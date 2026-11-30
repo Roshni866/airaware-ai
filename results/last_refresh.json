@@ -1,27 +1,27 @@
 {
-  "started_utc": "2026-11-29T11:54:20.639895+00:00",
-  "finished_utc": "2026-11-29T11:54:56.883483+00:00",
+  "started_utc": "2026-11-30T13:35:46.648236+00:00",
+  "finished_utc": "2026-11-30T13:36:31.712922+00:00",
   "success": true,
   "steps": [
     {
       "step": "data_pipeline",
       "ok": true,
-      "seconds": 34.847199
+      "seconds": 44.115776
     },
     {
       "step": "features",
       "ok": true,
-      "seconds": 0.337087
+      "seconds": 0.078713
     },
     {
       "step": "predict",
       "ok": true,
-      "seconds": 1.027056
+      "seconds": 0.838617
     }
   ],
   "forecast_status": "stale_data",
   "forecast_reason": "Latest observation is 4 days old (threshold: 3).",
-  "origin_date": "2026-11-25",
-  "target_date": "2026-11-26",
-  "point_forecast": 145.9
+  "origin_date": "2026-11-26",
+  "target_date": "2026-11-27",
+  "point_forecast": 139.7
 }
