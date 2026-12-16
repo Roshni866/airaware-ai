@@ -1,6 +1,6 @@
 # Data-quality report
 
-*Generated 2026-12-15 23:01 UTC by `src/data_pipeline.py`.*
+*Generated 2026-12-16 14:21 UTC by `src/data_pipeline.py`.*
 
 **Station:** New Delhi-8118 (U.S. Embassy Chanakyapuri, AirNow reference monitor) — OpenAQ location 8118, (28.63576, 77.22445), time zone Asia/Kolkata
 **Period:** 2018-01-01 to 2026-12-12
