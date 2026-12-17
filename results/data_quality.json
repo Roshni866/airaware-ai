@@ -9,14 +9,14 @@
     "timezone": "Asia/Kolkata",
     "parameter": "pm25"
   },
-  "retrieved_utc": "2026-12-16 14:21 UTC",
+  "retrieved_utc": "2026-12-17 09:47 UTC",
   "period": [
     "2018-01-01",
-    "2026-12-12"
+    "2026-12-13"
   ],
   "hourly": {
-    "raw_rows": 71999,
-    "rows_pm25": 71999,
+    "raw_rows": 72023,
+    "rows_pm25": 72023,
     "units_found": [
       "\u00b5g/m\u00b3"
     ],
@@ -43,13 +43,13 @@
     },
     "rows_exact_duplicate_dropped": 0,
     "timestamps_with_conflicting_values_averaged": 0,
-    "clean_hourly_rows": 64915
+    "clean_hourly_rows": 64939
   },
   "daily": {
-    "calendar_days": 3268,
-    "observed_days": 2625,
+    "calendar_days": 3269,
+    "observed_days": 2626,
     "missing_days": 643,
-    "coverage_pct": 80.32,
+    "coverage_pct": 80.33,
     "min_hours_rule": 18,
     "days_dropped_for_incomplete_hours": 328,
     "number_of_gaps": 181,
@@ -75,15 +75,15 @@
         "days": 17
       }
     ],
-    "last_observed_day": "2026-12-12",
+    "last_observed_day": "2026-12-13",
     "pm25_summary": {
-      "count": 2625.0,
+      "count": 2626.0,
       "mean": 101.8,
-      "std": 82.63,
+      "std": 82.61,
       "min": 6.42,
       "25%": 39.78,
       "50%": 73.33,
-      "75%": 143.17,
+      "75%": 143.03,
       "max": 650.57
     }
   },
@@ -146,9 +146,9 @@
     },
     {
       "year": 2026,
-      "days": 346,
-      "observed_days": 311,
-      "mean_pm25": 84.81,
+      "days": 347,
+      "observed_days": 312,
+      "mean_pm25": 84.86,
       "coverage_pct": 89.9
     }
   ],
