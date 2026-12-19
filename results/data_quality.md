@@ -1,16 +1,16 @@
 # Data-quality report
 
-*Generated 2026-12-18 09:33 UTC by `src/data_pipeline.py`.*
+*Generated 2026-12-19 09:11 UTC by `src/data_pipeline.py`.*
 
 **Station:** New Delhi-8118 (U.S. Embassy Chanakyapuri, AirNow reference monitor) — OpenAQ location 8118, (28.63576, 77.22445), time zone Asia/Kolkata
-**Period:** 2018-01-01 to 2026-12-14
+**Period:** 2018-01-01 to 2026-12-15
 
 ## Hourly validation
 
 | Check | Count |
 |---|---:|
-| Raw archive rows | 72,047 |
-| PM2.5 rows | 72,047 |
+| Raw archive rows | 72,071 |
+| PM2.5 rows | 72,071 |
 | Units found | µg/m³ |
 | Sensor IDs | 23534 |
 | Dropped: unexpected units | 0 |
@@ -18,7 +18,7 @@
 | Dropped: invalid value (-999 sentinel, repeated 1985 error value, other <0 or >999) | 4,549 |
 | Dropped: exact duplicate timestamp+value | 0 |
 | Timestamps with conflicting duplicates (averaged) | 0 |
-| Clean hourly observations | 64,963 |
+| Clean hourly observations | 64,987 |
 
 ## Daily coverage
 
@@ -26,12 +26,12 @@ Daily mean computed over the local (IST) day; requires ≥ 18 of 24 valid hours.
 
 | Metric | Value |
 |---|---:|
-| Calendar days | 3,270 |
-| Observed days | 2,627 (80.34%) |
+| Calendar days | 3,271 |
+| Observed days | 2,628 (80.34%) |
 | Missing days | 643 |
 | …of which had some hours but < 18 | 328 |
 | Number of gaps | 181 |
-| Last observed day | 2026-12-14 |
+| Last observed day | 2026-12-15 |
 
 Longest gaps: 2022-05-10 (135 d); 2019-02-11 (37 d); 2023-02-16 (26 d); 2024-03-23 (17 d); 2024-04-10 (17 d)
 
@@ -45,7 +45,7 @@ Longest gaps: 2022-05-10 (135 d); 2019-02-11 (37 d); 2023-02-16 (26 d); 2024-03-
 | 2023 | 365 | 268 | 73.4 | 104.3 |
 | 2024 | 366 | 286 | 78.1 | 109.6 |
 | 2025 | 365 | 348 | 95.3 | 88.7 |
-| 2026 | 348 | 313 | 89.9 | 84.9 |
+| 2026 | 349 | 314 | 90.0 | 85.1 |
 
 ## Missing-data policy
 
